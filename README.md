@@ -11,36 +11,63 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1. Open a new file and then select the Sketch icon.
+Launch Autodesk Fusion 360 and open a new design (File > New Design). In the SOLID
+tab, click the CREATE drop-down menu and select Create Sketch to enter Sketch mode,
+where the geometric profiles that form the base of the model are drawn.
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+2. Select the plane for sketching.
+After clicking Create Sketch, the default planes (XY, YZ and XZ) appear in the canvas. Click
+the plane on which the required view is to be drawn (for example, the Front plane). The
+view turns to face that plane and the sketching tools become active.
+3. Use sketching features (line, circle, arc, rectangle, polygon, etc.) to draw the given
+sketch.
+Open the CREATE menu in the SKETCH tab. Use Line (L) by clicking the start and end
+points, and Rectangle (R) by choosing 2-Point, 3-Point or Center Rectangle and clicking
+the corners or entering width and height. Draw circles, arcs and polygons in the same way,
+and fix exact sizes with Sketch Dimension (D).
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+<img width="274" height="439" alt="Screenshot 2026-12-04 160830" src="https://github.com/user-attachments/assets/47e4396a-6a7e-4d54-be84-6377932508d5" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+5. Use sketch modifying features (cut, trim, mirror, move, etc.) to edit the sketch.
+Open the MODIFY menu in the SKETCH tab. Trim (T) removes unwanted segments,
+Extend and Break lengthen or split lines, Fillet and Chamfer round or bevel corners,
+Offset (O) makes parallel copies and Move/Copy (M) repositions geometry. Use Mirror
+from the CREATE menu for symmetrical features.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+<img width="643" height="349" alt="Screenshot 2026-11-29 211002" src="https://github.com/user-attachments/assets/74c287ff-4dbf-4e80-83d3-74282d440f65" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+6. Use the Inspect feature to measure the dimensions of the sketch.
+Click INSPECT in the toolbar and select Measure (I). Click the lines, points or edges to be
+checked and read the length, angle or radius displayed. Compare the values with the given
+projection and correct the sketch if any dimension differs.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+<img width="697" height="629" alt="{E75ECFC9-D254-4E21-A8E8-360C4CAE1FDD}" src="https://github.com/user-attachments/assets/9cd5ff79-5fe2-44dc-af39-90bb0cf3092d" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
+7. After finishing the sketch, use the Finish Sketch option to finalize the sketch.
+Make sure all profiles are closed and fully dimensioned. Then click FINISH SKETCH (green
+tick) at the right end of the toolbar to exit the sketch and return to the model environment.
 
-7.	Use extrude option to convert 3D model from sketch
+<img width="254" height="105" alt="Screenshot 2026-11-30 010452" src="https://github.com/user-attachments/assets/af398ab6-5163-4fb3-b87d-28d2215ebf8a" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
+8. Use the Extrude option to convert the sketch into a 3D model.
+In the SOLID tab, open CREATE and select Extrude (E). Click the closed sketch profile,
+enter the extrusion distance (and taper angle, if required) and click OK to create the 3D
+solid. Repeat the sketch and extrude cycle until the model matches all the given views.
+9. After finishing the model, convert it to a drawing sheet as per ISO standard.
+Switch the workspace from DESIGN to Drawing > From Design. Select the standard as
+ISO, units in mm and a suitable sheet size, then click OK. Place the front, top and side
+views (first-angle projection), add dimensions and save or export the sheet as PDF.
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
+
+<img width="1920" height="890" alt="Screenshot 2026-11-30 141028" src="https://github.com/user-attachments/assets/d7ad96f0-f948-4ee0-a94c-889aece1232f" />
+<img width="1920" height="885" alt="Screenshot 2026-11-30 140932" src="https://github.com/user-attachments/assets/4dbae41b-5377-4038-ac55-1d467ed2534d" />
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
